@@ -1,0 +1,36 @@
+1020 runs to do (34 pairs) with 11 workers
+[   20s]    30/1020 kroA100        EGT_w0.1_mu0.0         mean=21282 std=0
+[   44s]    60/1020 kroA100        EGT_w0.3_mu0.0         mean=21282 std=0
+[   73s]    90/1020 kroA100        EGT_w0.5_mu0.0         mean=21282 std=0
+[  105s]   125/1020 kroA100        EGT_w1.0_mu0.0         mean=21282 std=0
+[  117s]   150/1020 kroA100        EGT_w0.1_mu0.05        mean=21282 std=0
+[  134s]   180/1020 kroA100        EGT_w0.3_mu0.05        mean=21282 std=0
+[  152s]   210/1020 kroA100        EGT_w0.5_mu0.05        mean=21282 std=0
+[  176s]   243/1020 kroA100        EGT_w1.0_mu0.05        mean=21282 std=0
+[  189s]   270/1020 kroA100        EGT_w0.1_mu0.1         mean=21282 std=0
+[  203s]   300/1020 kroA100        EGT_w0.3_mu0.1         mean=21282 std=0
+[  219s]   330/1020 kroA100        EGT_w0.5_mu0.1         mean=21282 std=0
+[  242s]   363/1020 kroA100        EGT_w1.0_mu0.1         mean=21282 std=0
+[  255s]   390/1020 kroA100        EGT_w0.1_mu0.2         mean=21282 std=0
+[  268s]   420/1020 kroA100        EGT_w0.3_mu0.2         mean=21282 std=0
+[  283s]   450/1020 kroA100        EGT_w0.5_mu0.2         mean=21282 std=0
+[  300s]   482/1020 kroA100        EGT_w1.0_mu0.2         mean=21282 std=0
+[  312s]   510/1020 kroA100        GA-U                   mean=21282 std=0
+[  325s]   542/1020 rastrigin-10D  EGT_w0.1_mu0.0         mean=0.612005 std=0.669
+[  335s]   572/1020 rastrigin-10D  EGT_w0.3_mu0.0         mean=1.87616 std=1.16
+[  345s]   600/1020 rastrigin-10D  EGT_w0.5_mu0.0         mean=2.4777 std=1.56
+[  355s]   630/1020 rastrigin-10D  EGT_w1.0_mu0.0         mean=4.24529 std=2.58
+[  369s]   661/1020 rastrigin-10D  EGT_w0.1_mu0.05        mean=8.01717e-05 std=0.000242
+[  384s]   690/1020 rastrigin-10D  EGT_w0.3_mu0.05        mean=0.000993831 std=0.00291
+[  398s]   720/1020 rastrigin-10D  EGT_w0.5_mu0.05        mean=0.000239918 std=0.000999
+[  411s]   750/1020 rastrigin-10D  EGT_w1.0_mu0.05        mean=0.173478 std=0.378
+[  425s]   780/1020 rastrigin-10D  EGT_w0.1_mu0.1         mean=8.40262e-05 std=0.000244
+[  439s]   810/1020 rastrigin-10D  EGT_w0.3_mu0.1         mean=0.00018135 std=0.000993
+[  452s]   840/1020 rastrigin-10D  EGT_w0.5_mu0.1         mean=5.15017e-05 std=0.000167
+[  465s]   870/1020 rastrigin-10D  EGT_w1.0_mu0.1         mean=9.28377e-05 std=0.000277
+[  479s]   900/1020 rastrigin-10D  EGT_w0.1_mu0.2         mean=0.00010921 std=0.000454
+[  493s]   930/1020 rastrigin-10D  EGT_w0.3_mu0.2         mean=1.0271e-05 std=3.06e-05
+[  505s]   960/1020 rastrigin-10D  EGT_w0.5_mu0.2         mean=0.000306089 std=0.00121
+[  520s]   992/1020 rastrigin-10D  EGT_w1.0_mu0.2         mean=0.000298182 std=0.000963
+[  531s]  1020/1020 rastrigin-10D  GA-U                   mean=0.000201881 std=0.00057
+campaign finished in 532s -> C:\Users\admin\Desktop\Projet-thj\results\sensitivity

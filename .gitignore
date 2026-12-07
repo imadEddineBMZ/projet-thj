@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/*/
+!results/.gitkeep
+*.tmp.npz
+Note_de_cadrage_EGT-GA.pdf
+Projet IVM2_2026-1.pdf

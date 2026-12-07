@@ -1,0 +1,22 @@
+{
+  "name": "main",
+  "description": "Main campaign (Part E): 2 problem families, 30 runs, same engine, budget and seeds for every algorithm. (w, mu) calibrated on configs/pilot.json (held-out instances).",
+  "runs": 30,
+  "seed": 2026,
+  "ga": {"pop_size": 100, "n_offspring": 100},
+  "problems": [
+    {"family": "tsp", "name": "berlin52", "target_gap": 0.0, "budget_per_dim": 100},
+    {"family": "tsp", "name": "kroA100",  "target_gap": 0.0, "budget_per_dim": 100},
+    {"family": "tsp", "name": "ch130",    "target_gap": 0.0, "budget_per_dim": 100},
+    {"family": "tsp", "name": "pcb442",   "target_gap": 0.0, "budget_per_dim": 100},
+    {"family": "continuous", "name": "rosenbrock", "dim": 30, "budget_per_dim": 10000, "target": 10.0},
+    {"family": "continuous", "name": "rastrigin",  "dim": 30, "budget_per_dim": 10000, "target": 1e-4},
+    {"family": "continuous", "name": "ackley",     "dim": 30, "budget_per_dim": 10000, "target": 1e-4}
+  ],
+  "algorithms": [
+    {"label": "EGT-GA", "controller": "egt", "w": 0.5, "mu": 0.05},
+    {"label": "GA-U",   "controller": "uniform"},
+    {"label": "GA-PM",  "controller": "pm", "mu": 0.05},
+    {"label": "GA-AP",  "controller": "ap", "mu": 0.05}
+  ]
+}

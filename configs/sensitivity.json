@@ -1,0 +1,15 @@
+{
+  "name": "sensitivity",
+  "description": "Sensitivity of EGT-GA to the intensity of selection w and the strategy mutation rate mu.",
+  "runs": 30,
+  "seed": 2028,
+  "ga": {"pop_size": 100, "n_offspring": 100},
+  "problems": [
+    {"family": "tsp", "name": "kroA100", "target_gap": 0.0, "budget_per_dim": 100},
+    {"family": "continuous", "name": "rastrigin", "dim": 10, "budget_per_dim": 10000, "target": 1e-4}
+  ],
+  "algorithms": [
+    {"label": "EGT_w{w}_mu{mu}", "controller": "egt", "sweep": {"w": [0.1, 0.3, 0.5, 1.0], "mu": [0.0, 0.05, 0.1, 0.2]}},
+    {"label": "GA-U", "controller": "uniform"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pilot_v2",
+  "description": "Calibration of (w, mu) and of the success targets on instances that are NOT used in the main campaign.",
+  "runs": 10,
+  "seed": 7,
+  "ga": {"pop_size": 100, "n_offspring": 100},
+  "problems": [
+    {"family": "tsp", "name": "eil76", "target_gap": 0.0, "budget_per_dim": 2000},
+    {"family": "continuous", "name": "rosenbrock", "dim": 10, "budget_per_dim": 10000, "target": 1e-2},
+    {"family": "continuous", "name": "ackley", "dim": 10, "budget_per_dim": 10000, "target": 1e-4}
+  ],
+  "algorithms": [
+    {"label": "GA-U", "controller": "uniform"},
+    {"label": "GA-PM", "controller": "pm", "mu": 0.05},
+    {"label": "GA-AP", "controller": "ap", "mu": 0.05},
+    {"label": "EGT_w{w}_mu{mu}", "controller": "egt", "sweep": {"w": [0.5, 1.0], "mu": [0.01, 0.02, 0.05, 0.1]}}
+  ]
+}

@@ -1,0 +1,5 @@
+# Python >= 3.8
+numpy>=1.21        # all numerical work (brief: standard library + NumPy)
+scipy>=1.7         # justified: Wilcoxon / Friedman tests, linear program of the Nash mixture
+matplotlib>=3.4    # justified: figures of Part F
+pytest>=7          # tests only

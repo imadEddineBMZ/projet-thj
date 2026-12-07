@@ -1,0 +1,15 @@
+390 runs to do (13 pairs) with 11 workers
+[  190s]    53/390 pcb442         GA-AP                  mean=51074.6 std=140
+[  204s]    61/390 rosenbrock-30D EGT-GA                 mean=68.0423 std=55.2
+[  245s]    90/390 rosenbrock-30D GA-U                   mean=62.3465 std=35.9
+[  290s]   120/390 rosenbrock-30D GA-PM                  mean=58.3712 std=31.8
+[  331s]   150/390 rosenbrock-30D GA-AP                  mean=163.593 std=132
+[  378s]   181/390 rastrigin-30D  EGT-GA                 mean=0.039784 std=0.181
+[  419s]   210/390 rastrigin-30D  GA-U                   mean=0.000557125 std=0.00091
+[  460s]   240/390 rastrigin-30D  GA-PM                  mean=0.000377744 std=0.000865
+[  499s]   270/390 rastrigin-30D  GA-AP                  mean=5.97751 std=3.3
+[  546s]   302/390 ackley-30D     EGT-GA                 mean=0.00925298 std=0.0144
+[  595s]   330/390 ackley-30D     GA-U                   mean=0.000851682 std=0.00186
+[  642s]   360/390 ackley-30D     GA-PM                  mean=0.00120936 std=0.00146
+[  683s]   390/390 ackley-30D     GA-AP                  mean=0.867915 std=0.526
+campaign finished in 684s -> C:\Users\admin\Desktop\Projet-thj\results\main

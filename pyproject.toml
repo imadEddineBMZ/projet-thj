@@ -1,0 +1,9 @@
+[project]
+name = "egt-ga"
+version = "0.1.0"
+description = "Genetic algorithm with operator allocation driven by an evolutionary population game"
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.21", "scipy>=1.7", "matplotlib>=3.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
